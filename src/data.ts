@@ -49,7 +49,7 @@ export const portfolioData: {
   name: "Mohamed El Nakouzi",
   title: "Software Engineer | Mechatronics Engineer",
   profile:
-    "Honors and Distinction Mechatronics Engineer with experience in full-stack development, AI-enabled applications, Unity, and production deployment. Skilled in Docker, AWS, Nginx, AI agents, n8n automation, robotics, and AR systems.",
+    "Software Engineer and Electrical and Computer Engineering graduate student (AI and Machine Learning track) with 1+ year of professional experience and 2+ years of project work. Skilled in building full-stack and AI-enabled applications using Java, Spring Boot, Python, FastAPI, Angular, and Next.js, with hands-on background in agentic AI, computer vision, Unity AR/VR, Docker, and cloud deployment.",
   contact: {
     email: "nakouzim2004@gmail.com",
     phone: "+961 71 617 459",
@@ -58,6 +58,12 @@ export const portfolioData: {
     linkedin: "https://linkedin.com/in/mohamed-el-nakouzi",
   },
   education: [
+    {
+      degree: "M.E. in Electrical and Computer Engineering, American University of Beirut",
+      date: "Sep 2026 - Present",
+      location: "Beirut, Lebanon",
+      details: ["AI and Machine Learning Track."],
+    },
     {
       degree: "B.E. in Mechatronics Engineering, Lebanese American University",
       date: "Sep 2022 - May 2026",
@@ -106,6 +112,20 @@ export const portfolioData: {
     },
   ],
   projects: [
+    {
+      name: "Prova | M.E. Thesis, AUB",
+      date: "Sep 2026 - Present",
+      bullets: [
+        "Building an AI scenario generator for protocol-based disaster simulations in real-time Unity VR training for first responders, including the Lebanese Red Cross and Civil Defense.",
+      ],
+    },
+    {
+      name: "Archival Photo Restoration and Colorization | AUB",
+      date: "Sep 2026 - Dec 2026",
+      bullets: [
+        "Developed a lightweight deep learning model to repair structural damage and add historically plausible color while preserving image fidelity, matching the quality of heavier architectures.",
+      ],
+    },
     {
       name: "T.A.C.T: Tactical Augmented Coaching Translator",
       demoUrl: "https://youtu.be/rNGbi9OeANU?si=NVREzw0GbWTXKD8e",
