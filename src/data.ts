@@ -51,7 +51,7 @@ export const portfolioData: {
   profile:
     "Software Engineer and Electrical and Computer Engineering graduate student (AI and Machine Learning track) with 1+ year of professional experience and 2+ years of project work. Skilled in building full-stack and AI-enabled applications using Java, Spring Boot, Python, FastAPI, Angular, and Next.js, with hands-on background in agentic AI, computer vision, Unity AR/VR, Docker, and cloud deployment.",
   contact: {
-    email: "nakouzim2004@gmail.com",
+    email: "mohamed.elnakouzi@gmail.com",
     phone: "+961 71 617 459",
     location: "Saida, Lebanon",
     github: "https://github.com/elnakouzimohamed",
@@ -73,9 +73,19 @@ export const portfolioData: {
   ],
   experience: [
     {
+      role: "AI Graduate Research Assistant",
+      company: "American University of Beirut",
+      date: "Sep 2026 - Present",
+      location: "Beirut, Lebanon",
+      bullets: [
+        "Collaborating with the MEDAIGENCY team to develop AI applications for disaster preparedness, response, and recovery in the Middle East and the wider Mediterranean region.",
+        "Mentoring students in the Minor in Humanitarian Engineering and Public Health Innovations on their capstone project.",
+      ],
+    },
+    {
       role: "AI Software Engineer",
       company: "Globalistic Tech Offshore",
-      date: "March 2025 - May 2026",
+      date: "May 2025 - May 2026",
       location: "Byblos, Lebanon",
       bullets: [
         "Developed and maintained AI-enabled web applications and backend services, integrating intelligent features to automate workflows and improve user experience.",
@@ -130,18 +140,20 @@ export const portfolioData: {
       name: "T.A.C.T: Tactical Augmented Coaching Translator",
       demoUrl: "https://youtu.be/rNGbi9OeANU?si=NVREzw0GbWTXKD8e",
       demoLabel: "Watch Demo",
-      date: "Sep 2025 - May 2026",
+      date: "Sep 2025 - Present",
       bullets: [
-        "Developed an AI-powered AR basketball training system that converts tactic-board drawing videos into real-time 3D player animations for clearer coach-player communication.",
-        "Implemented AR features such as spatial anchoring, court calibration, and persistent court placement, while integrating Roboflow-based human detection, tracking, action verification, and pose evaluation.",
+        "Built an agentic AI pipeline for basketball academies that converts tactic-board recordings into real-time 3D player animations in AR using Docker, FastAPI, Roboflow, and Unity.",
+        "Implemented spatial anchoring, court calibration, and persistent court placement, and used computer vision to verify trainee movements through human detection, tracking, action verification, and pose evaluation.",
+        "Hosted the backend on AWS, built a live phone camera bridge, and deployed the AR application on Meta Quest 3.",
       ],
     },
     {
       name: "AURA: Augmented University Real-Time Assistant",
       date: "Sep 2025 - May 2026",
       bullets: [
-        "Developed an AI-powered university assistant supporting AI Tutor chat, asynchronous lecture generation, and automated assessment generation.",
+        "Led a team building an AI-powered university assistant with Next.js and FastAPI for AI Tutor conversations, asynchronous lecture generation, and automated assessments.",
         "Built agentic AI workflows using LangChain and LangGraph, and deployed the platform using Docker, AWS, and Nginx for production server access.",
+        "Supported students across two course sections preparing for final exams and presented the platform to LAU leadership, including the university president.",
       ],
     },
     {
